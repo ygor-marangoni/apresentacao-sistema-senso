@@ -1,0 +1,86 @@
+﻿/* Ajustes da revisão final: oferta e transição para demonstração. */
+window.SENSO_A[7].html = window.SENSO_A[7].html
+  .replace('<strong>R$ 1.049</strong><small>pagamento pelo kit</small>','<strong>R$ 1.049 <small>por kit</small></strong>')
+  .replace('<strong>R$ 1.549</strong><small>pagamento pelo kit</small>','<strong>R$ 1.549 <small>por kit</small></strong>')
+  .replace('<strong>R$ 150 <small>/ mês</small></strong><small>mensalidade proposta</small>','<strong>R$ 150 <small>/ mês</small></strong>');
+const liveSlide = window.SENSO_B.find(s => s.section === 'Senso Live');
+if (liveSlide) liveSlide.html = `<div class="live-refined"><div class="live-refined-copy"><p class="prod-kicker">SENSO LIVE</p><h1>Vamos conhecer<br>o Senso.</h1><p>Da leitura dos sinais ao acompanhamento de uma situação de risco.</p><div class="live-refined-tag"><span></span> Demonstração com dados simulados</div></div><div class="live-refined-visual"><img src="assets/images/senso-live-casa.png" alt="Representação conceitual de uma casa monitorada"><span>MONITORAMENTO RESIDENCIAL · CONCEITO</span></div></div>`;
+/* Revisão de copy: a tela fica concisa e os detalhes permanecem na fala/notas. */
+const refineSlideCopy = (slide, pairs) => {
+  if (!slide) return;
+  for (const [before, after] of pairs) slide.html = slide.html.replace(before, after);
+};
+refineSlideCopy(window.SENSO_A[1], [
+  ['A longevidade aumenta e a estrutura de cuidado precisa acompanhar essa transformação.', 'Mais longevidade pede novas formas de cuidado.']
+]);
+refineSlideCopy(window.SENSO_A[2], [
+  ['Familiares precisam acompanhar quem está distante sem comprometer sua privacidade.', 'A família quer acompanhar à distância sem invadir a privacidade.'],
+  ['Pessoas autônomas que vivem sozinhas e desejam permanecer em casa.', 'Pessoas autônomas que vivem sozinhas e querem permanecer em casa.'],
+  ['Quem busca acompanhar o bem-estar e saber quando agir.', 'Acompanhar o bem-estar e saber quando agir.']
+]);
+refineSlideCopy(window.SENSO_A[4], [
+  ['Familiares valorizam uma forma de acompanhar idosos que vivem sozinhos, preservando a privacidade e ajudando a identificar riscos.', 'Famílias valorizam acompanhamento que preserva a privacidade e ajuda a perceber riscos.'],
+  ['15 a 20 pessoas. Metas: 70% reconhecerem a insegurança, mais de 60% valorizarem a ausência de câmeras e 50% aceitarem testar um piloto.', '15 a 20 familiares. Metas: 70% reconhecerem a insegurança; mais de 60% valorizarem a ausência de câmeras; 50% aceitarem um piloto.'],
+  ['Mais de 1.000 buscas mensais e/ou crescimento de 10% em seis meses, conforme os termos e a região definidos no estudo.', 'Meta: mais de 1.000 buscas por mês e/ou crescimento de 10% em seis meses, nos termos e na região definidos.'],
+  ['10 participantes previstos. Meta de 70% identificarem demanda recorrente por privacidade e discrição.', '10 empresários. Meta: pelo menos 70% identificarem demanda recorrente por privacidade e discrição.'],
+  ['Os percentuais são critérios de validação, não resultados medidos.', 'Metas planejadas, não resultados medidos.']
+]);
+refineSlideCopy(window.SENSO_A[5], [
+  ['Categorias diferentes atendem a necessidades diferentes. A proposta Senso ainda depende de validação.', 'Cada categoria atende a uma necessidade. A proposta do Senso ainda depende de validação.'],
+  ['Referências pesquisadas no plano: MedicMe, TeleHelp, HelpCare e Apple Watch. Algumas soluções já incluem detecção automática.', 'Exemplos do plano: MedicMe, TeleHelp, HelpCare e Apple Watch. Algumas soluções também detectam automaticamente.']
+]);
+refineSlideCopy(window.SENSO_A[7], [
+  ['Dois kits de instalação e um serviço contínuo para acompanhar a rotina.', 'Dois kits de instalação e uma assinatura de acompanhamento.'],
+  ['Para uma residência com cobertura essencial.', 'Cobertura essencial para uma residência.'],
+  ['Mais pontos de monitoramento na residência.', 'Mais sensores em diferentes pontos da casa.'],
+  ['Acompanhamento para quem cuida à distância.', 'Acompanhamento remoto para familiares.']
+]);
+window.SENSO_A[7].notes = 'Valores propostos para o modelo acadêmico. O hardware ainda não foi fabricado. A operação inicial foi planejada para Uberlândia. O Essencial prevê gateway, três nós sensores, sensor ambiental e instalação. O Ampliado prevê gateway, seis nós sensores, sensor ambiental e instalação. O Senso Cuidado propõe assinatura mensal com plataforma, aplicativo, notificações, manutenção, suporte e configuração.';
+refineSlideCopy(window.SENSO_B[0], [
+  ['O cálculo supõe lucro mensal constante e não considera o período até a operação se estabilizar.', 'Retorno simples após a estabilização, supondo lucro mensal constante.']
+]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['Estoque e caixa já estão incluídos no total.', 'O total inclui o capital de giro.'],
+  ['Na estimativa em escala, esses dois componentes formam a necessidade de capital de giro.', 'Estoque inicial e caixa mínimo compõem essa parcela.']
+]);
+const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
+refineSlideCopy(partnerSlide, [
+  ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],
+  ['Fabricantes de sensores, empresas de IoT e provedores de infraestrutura em nuvem.', 'Fabricantes de sensores, empresas de IoT e provedores de nuvem.']
+]);
+if (partnerSlide) {
+  partnerSlide.html = partnerSlide.html
+    .replace('Rede potencial para desenvolver o produto e chegar às famílias.', 'Tecnologia, cuidado e implantação: frentes do modelo proposto.')
+    .replace('<span class="partner-mark">T</span>', '<span class="partner-mark"><img src="assets/images/icons-3d/connected-sensor.png" alt=""></span>')
+    .replace('<span class="partner-mark">S</span>', '<span class="partner-mark"><img src="assets/images/icons-3d/care.png" alt=""></span>')
+    .replace('<span class="partner-mark">D</span>', '<span class="partner-mark"><img src="assets/images/icons-3d/home-installation.png" alt=""></span>')
+    .replace('<span>Parcerias potenciais, ainda não formalizadas.</span>', '')
+    .replace('Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Tecnologia, cuidado e implantação: frentes do modelo proposto.')
+    .replace('Fabricantes de sensores, empresas de IoT e provedores de infraestrutura em nuvem.', 'Sensores, conectividade IoT e infraestrutura em nuvem.')
+    .replace('Clínicas, profissionais de saúde e empresas de home care.', 'Clínicas, profissionais e serviços de cuidado domiciliar.');
+}
+const architectureSlide = window.SENSO_B.find(s => s.title.startsWith('Como os sinais'));
+refineSlideCopy(architectureSlide, [
+  ['Uma arquitetura pesquisada para o produto, ainda dependente de validação em campo.', 'Arquitetura pesquisada. Validação em campo ainda necessária.'],
+  ['Wi-Fi sensing busca interpretar alterações nos sinais de rádio relacionadas à presença e ao movimento.', 'Wi-Fi sensing relaciona mudanças nos sinais de rádio à presença e ao movimento.'],
+  ['A confiabilidade depende de hardware compatível, ambiente, processamento, calibração e testes reais. A detecção física não foi comprovada pelo MVP.', 'A confiabilidade depende de hardware compatível, ambiente, processamento, calibração e testes reais. O MVP não comprovou detecção física.']
+]);
+const mvpSlide = window.SENSO_B.find(s => s.title.startsWith('Da ideia à primeira versão'));
+refineSlideCopy(mvpSlide, [
+  ['Um MVP de software para explorar a experiência de acompanhamento.', 'MVP de software com dados simulados para demonstrar o acompanhamento.'],
+  ['A plataforma reúne sensores virtuais, dados simulados e uma residência tridimensional em uma única experiência.', 'Sensores virtuais, dados simulados e residência tridimensional compõem a experiência.'],
+  ['Visualização de informações e atividades da residência.', 'Visualização da rotina e do histórico da residência.'],
+  ['Cenários demonstram como sinais podem gerar notificações.', 'Regras aplicadas a dados simulados geram alertas demonstrativos.'],
+  ['Construção do hardware, captura real de sinais, calibração e validação residencial.', 'Hardware físico, sinais reais, calibração e validação em residências.']
+]);
+if (mvpSlide) {
+  mvpSlide.html = mvpSlide.html
+    .replace('<div><span>ACOMPANHAMENTO</span>', '<div><img class="mvp-function-icon" src="assets/images/icons-3d/dashboard.png" alt=""><span>ACOMPANHAMENTO</span>')
+    .replace('<div><span>ANÁLISE</span>', '<div><img class="mvp-function-icon" src="assets/images/icons-3d/alerts.png" alt=""><span>ANÁLISE</span>')
+    .replace('<div><span>PRÓXIMAS ETAPAS</span>', '<div><img class="mvp-function-icon" src="assets/images/icons-3d/validation.png" alt=""><span>PRÓXIMAS ETAPAS</span>');
+}
+mvpSlide.notes = 'O MVP reúne dashboard, sensores virtuais, histórico, gráficos, motor de regras, central de alertas e simulação tridimensional da residência. Os dados são simulados. A demonstração de emergência não aciona serviços externos. Próximas etapas: construir hardware, capturar sinais reais, calibrar o sistema e validar em residências.';
+window.SENSO_A[2].notes = 'O plano define dois públicos: idosos de 70 a 85 anos que vivem sozinhos e desejam permanecer em casa, e familiares de 35 a 55 anos que acompanham o bem-estar e podem contratar a solução. Os intervalos etários ficam nas notas para preservar a composição visual limpa. Quedas, imobilidade, mudanças de rotina, sinais de mal-estar quando relatados e dificuldade de pedir ajuda compõem o problema.';
+/* O cronograma soma 15 minutos de apresentação e 5 minutos de demonstração. */
+const presentationTiming = ['0:25','0:50','0:50','0:55','1:30','1:00','0:55','0:55','1:00','1:00','1:10','0:45','1:05','1:05','1:05','5:00','0:30'];
+[...window.SENSO_A, ...window.SENSO_B].forEach((slide, i) => { slide.duration = presentationTiming[i]; });
