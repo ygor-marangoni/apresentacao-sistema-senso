@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“No cenário inicial, 100 clientes a R$ 150 representam R$ 15 mil mensais em assinaturas. Para alcançar a margem líquida de 20%, os custos, despesas e tributos precisam somar R$ 12 mil, restando R$ 3 mil de lucro mensal. Dividindo os R$ 80 mil por esse resultado, chegamos a 26,7 meses após a estabilização. O detalhamento dos R$ 12 mil por categoria e o fluxo de caixa ainda precisam ser construídos.”
+“No plano financeiro, 100 assinaturas representam R$ 15 mil mensais e dez kits acrescentam R$ 10.490, totalizando R$ 25.490. O plano informa custos fixos e variáveis de R$ 50.412,38, uma diferença negativa de R$ 24.922,38 antes de outros ajustes. Cada kit Essencial tem custo estimado de componentes de R$ 529, além da instalação. Precisamos verificar se esses custos já integram o total antes de calcular o resultado final e o retorno.”
 
 ## 10 · Operação em escala · 1min · Rafael
 
