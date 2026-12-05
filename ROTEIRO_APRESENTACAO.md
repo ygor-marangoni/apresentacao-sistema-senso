@@ -53,11 +53,11 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“Cem assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. Além delas, a venda de dez kits Essenciais representa R$ 10.490 em receita de venda única. O lucro projetado de R$ 3 mil corresponde a 20% da receita das assinaturas; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. Para iniciar essa estrutura, estimamos um investimento de R$ 80 mil.”
+“Cem assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. Dez kits Essenciais representam R$ 10.490 em receita de venda única. A instalação já está incluída no preço e custa de R$ 120 a R$ 180 por kit. Após componentes e instalação, restam R$ 340 a R$ 400 por kit antes dos demais custos. Nas assinaturas, o lucro projetado de R$ 3 mil corresponde a 20% da receita. A contribuição dos kits ainda não está incluída nesse resultado líquido.”
 
 ## 10 · Caminho até o lucro · 1min · Rafael
 
-“O gráfico mostra o retorno acumulado para a estrutura enxuta. A linha parte de R$ 80 mil investidos e sobe R$ 3 mil por mês, considerando o lucro constante após a estabilização. Nesse cálculo simples, o investimento é recuperado em aproximadamente 26,7 meses. O prazo não inclui o tempo até estabilizar a operação e depende de alcançarmos o lucro projetado.”
+“O gráfico mostra o retorno acumulado considerando o lucro projetado das assinaturas. A linha parte de R$ 80 mil investidos e sobe R$ 3 mil por mês, considerando esse lucro constante após a estabilização. Nesse cálculo simples, o investimento é recuperado em aproximadamente 26,7 meses. O prazo não inclui a contribuição dos kits nem o tempo até estabilizar a operação.”
 
 ## 11 · Avaliação estratégica · 1min10s · Rafael
 

@@ -109,6 +109,16 @@ refineSlideCopy(window.SENSO_B[1], [
 ]);
 const cenarioSlide = window.SENSO_B.find(slide => slide.html.includes('Estimativas, não vendas realizadas.'));
 refineSlideCopy(cenarioSlide, [['<small>Estimativas, não vendas realizadas.</small>', '']]);
+refineSlideCopy(window.SENSO_B[0], [
+  ['<small>Receita de venda única, adicional às assinaturas.</small>', '<small>Instalação incluída: custo de R$ 120 a R$ 180 por kit.</small><small>Após componentes e instalação: R$ 340 a R$ 400 por kit, antes dos demais custos.</small>'],
+  ['<span>Lucro mensal projetado</span><b>R$ 3 mil</b>', '<span>Lucro mensal · assinaturas</span><b>R$ 3 mil</b>'],
+  ['<div class="finance-warning">A composição dos custos dessa fase ainda não está detalhada no plano.</div>', '']
+]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['Retorno acumulado na operação estabilizada.', 'Retorno acumulado com o lucro projetado das assinaturas.'],
+  ['R$ 80 mil de investimento ÷ R$ 3 mil de lucro mensal.', 'R$ 80 mil de investimento ÷ R$ 3 mil mensais das assinaturas.']
+]);
+window.SENSO_B[0].notes += ' O preço de R$ 1.049 do Kit Essencial já inclui instalação; ela custa R$ 120 a R$ 180 por unidade. Após R$ 529 em componentes e instalação, restam de R$ 340 a R$ 400 por kit antes de outros custos. Para dez kits seriam R$ 3.400 a R$ 4.000 antes desses custos; isso não é lucro líquido e não foi somado ao lucro de R$ 3 mil das assinaturas.';
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
 refineSlideCopy(partnerSlide, [
   ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],
