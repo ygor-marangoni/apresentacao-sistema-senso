@@ -130,6 +130,14 @@ refineSlideCopy(window.SENSO_B[1], [
   ['Após a estabilização, considerando lucro constante destinado à recuperação do investimento.', 'Após a estabilização, com lucro de assinaturas constante. A contribuição líquida dos kits ainda não integra esta conta.']
 ]);
 window.SENSO_B[0].notes = 'O resumo executivo projeta R$ 15 mil mensais com 100 assinaturas e margem líquida de 20%, ou R$ 3 mil. A composição dos custos dessa margem não está discriminada. O Kit Essencial custa R$ 1.049 com instalação; usando R$ 529 de componentes arredondados e R$ 150 de instalação, restam R$ 370 por kit antes de demais despesas e tributos. Para dez kits, R$ 3.700 antes desses custos não é lucro líquido nem pode ser somado diretamente aos R$ 3 mil. O DRE cita margem bruta de 88% sobre receita líquida total, mas seus números não fecham com custos e faturamento informados; não demonstra margem do SaaS.';
+refineSlideCopy(window.SENSO_B[0], [[
+  '<div class="subscription-kit"><span>Venda de kits · 10 × R$ 1.049</span><strong>R$ 10.490</strong><small>Por kit: R$ 1.049 − R$ 529 em componentes − R$ 150 em instalação = R$ 370.</small><small>10 kits: R$ 3.700 antes de demais despesas e impostos.</small></div>',
+  '<div class="subscription-kit kit-highlight"><div class="kit-highlight-head"><span>KIT ESSENCIAL · POR UNIDADE</span><strong>R$ 370</strong></div><p>R$ 1.049 − R$ 529 em componentes − R$ 150 de instalação</p><div class="kit-highlight-total"><b>10 kits → R$ 3.700</b><span>De R$ 10.490 em vendas, antes dos demais custos e impostos</span></div></div>'
+]]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['R$ 80 mil de investimento ÷ R$ 3 mil mensais das assinaturas.', 'R$ 80 mil ÷ R$ 3 mil/mês'],
+  ['Após a estabilização, com lucro de assinaturas constante. A contribuição líquida dos kits ainda não integra esta conta.', '<b>Somente assinaturas</b><span>Após a estabilização · kits não incluídos</span>']
+]);
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
 refineSlideCopy(partnerSlide, [
   ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],
