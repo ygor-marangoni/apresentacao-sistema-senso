@@ -35,6 +35,7 @@
     const slideElements=stage.querySelectorAll('.slide');
     slideElements.forEach((el,i)=>el.hidden=i!==current);
     const active=slideElements[current];
+    if (current === 9 && window.initReturnChart) window.initReturnChart();
     if(shouldFade){
       const selector=entryTargets[current];
       if(selector){
