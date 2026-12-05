@@ -43,6 +43,15 @@ refineSlideCopy(window.SENSO_B[1], [
   ['Estoque e caixa já estão incluídos no total.', 'O total inclui o capital de giro.'],
   ['Na estimativa em escala, esses dois componentes formam a necessidade de capital de giro.', 'Estoque inicial e caixa mínimo compõem essa parcela.']
 ]);
+refineSlideCopy(window.SENSO_B[0], [
+  ['Conta baseada nas assinaturas; receitas com kits não estão incluídas.', 'A margem é uma hipótese; custos, despesas e impostos precisam de detalhamento.'],
+  ['Retorno simples após a estabilização, supondo lucro mensal constante.', 'Ponto de equilíbrio: depende dos custos fixos e da margem por cliente. O prazo até a estabilização não está incluído.']
+]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['<div><span>Caixa mínimo</span><b>R$ 105.865,99</b></div><footer>As premissas deste cenário ainda precisam ser conciliadas com o plano comercial.</footer>', '<div><span>Caixa mínimo</span><b>R$ 105.865,99</b></div><div><span>Capital de giro estimado</span><b>R$ 293.465,99</b></div><footer>Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença entre cenários ainda precisa ser detalhada.</footer>']
+]);
+window.SENSO_B[0].notes = 'Cem clientes a R$ 150 geram R$ 15 mil mensais em assinaturas. A margem líquida de 20% é uma hipótese; custos, despesas e impostos precisam ser detalhados. Os R$ 3 mil mensais e os 26,7 meses são uma aproximação após estabilização, sem incluir o tempo até atingir 100 clientes. O retorno desde o início requer fluxo de caixa. O ponto de equilíbrio depende dos custos fixos e da margem de contribuição por cliente.';
+window.SENSO_B[1].notes = 'A operação em escala estima R$ 545.465,96. Estoque inicial e caixa mínimo somam R$ 293.465,99 de capital de giro, já incluído no total. Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença precisa ser detalhada e conciliada com o plano comercial.';
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
 refineSlideCopy(partnerSlide, [
   ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],

@@ -53,11 +53,11 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“No cenário inicial, estimamos R$ 15 mil de receita recorrente mensal: 100 clientes multiplicados pela mensalidade média de R$ 150. Com margem líquida assumida de 20%, isso corresponderia a R$ 3 mil de lucro ao mês. Dividindo o investimento inicial de R$ 80 mil por esse lucro, o retorno simples seria de 26,7 meses. A contagem começa depois que a operação estabiliza e supõe lucro constante. É uma projeção acadêmica; não inclui a receita dos kits e não representa resultado realizado.”
+“No cenário inicial, 100 clientes a R$ 150 representam R$ 15 mil mensais. A margem líquida de 20% é uma hipótese: custos, despesas e impostos ainda precisam ser detalhados. Com ela, estimamos R$ 3 mil por mês e 26,7 meses de retorno simples após a estabilização. A conta não inclui o tempo até atingir 100 clientes e precisa ser complementada pelo fluxo de caixa. O ponto de equilíbrio depende dos custos fixos e da margem de contribuição por cliente.”
 
 ## 10 · Operação em escala · 1min · Rafael
 
-“O segundo cenário estima R$ 545.465,96 para uma operação em escala. O total reúne R$ 187.600 de estoque inicial, R$ 178.499,97 em investimentos fixos, R$ 105.865,99 de caixa mínimo e R$ 73.500 em despesas pré-operacionais. Estoque e caixa mínimo compõem o capital de giro e já estão incluídos no total. Este cenário usa premissas diferentes do cálculo de retorno e ainda precisa ser conciliado com o plano comercial.”
+“O segundo cenário estima R$ 545.465,96 para uma operação em escala. Estoque e caixa mínimo somam R$ 293.465,99 de capital de giro, já incluído no total. Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença entre os cenários ainda precisa ser detalhada e conciliada com o plano comercial.”
 
 ## 11 · Avaliação estratégica · 1min10s · Rafael
 
