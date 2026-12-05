@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“Na fase enxuta, 100 assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. O lucro projetado de R$ 3 mil corresponde a 20% dessa receita; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. Para iniciar essa estrutura, estimamos um investimento de R$ 80 mil.”
+“Cem assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. Além delas, a venda de dez kits Essenciais representa R$ 10.490 em receita de venda única. O lucro projetado de R$ 3 mil corresponde a 20% da receita das assinaturas; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. Para iniciar essa estrutura, estimamos um investimento de R$ 80 mil.”
 
 ## 10 · Caminho até o lucro · 1min · Rafael
 

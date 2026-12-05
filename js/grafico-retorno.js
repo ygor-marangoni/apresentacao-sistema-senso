@@ -40,7 +40,7 @@
               grid:{color:ctx=>ctx.tick.value===0?'#0d3851':'#cadfd5',lineWidth:ctx=>ctx.tick.value===0?2:1}}}
         }
       });
-      if (fallback) fallback.hidden = true;
+      if (fallback) fallback.setAttribute('hidden', '');
     } catch (error) {
       wrap.hidden = true;
       console.error('Não foi possível iniciar o gráfico de retorno.', error);

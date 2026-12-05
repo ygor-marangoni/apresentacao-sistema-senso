@@ -98,6 +98,17 @@ refineSlideCopy(window.SENSO_B[0], [[
   '<article class="finance-operating finance-subscriptions"><span class="finance-label">RECEITA RECORRENTE</span><h2>Assinaturas em operação</h2><div class="subscription-assumptions"><div><strong>100</strong><span>clientes projetados</span></div><div><strong>R$ 150</strong><span>mensalidade por cliente</span></div><div><strong>20%</strong><span>margem líquida projetada</span></div></div><div class="subscription-results"><div><span>Receita mensal</span><b>R$ 15 mil</b><small>100 clientes × R$ 150</small></div><div><span>Receita em 12 meses</span><b>R$ 180 mil</b><small>R$ 15 mil × 12</small></div></div><p>Receita recorrente das assinaturas; vendas de kits são adicionais.</p></article>'
 ]]);
 refineSlideCopy(window.SENSO_B[1], [['<div class="return-plot"><svg', '<div class="return-plot"><div class="return-canvas-wrap" hidden><canvas id="return-chart" role="img" aria-label="Projeção de retorno acumulado. Passe o ponteiro sobre os meses para ver os valores."></canvas></div><svg']]);
+refineSlideCopy(window.SENSO_B[0], [
+  ['PLANEJAMENTO FINANCEIRO · FASE INICIAL', 'PLANEJAMENTO FINANCEIRO'],
+  ['<p>Receita recorrente das assinaturas; vendas de kits são adicionais.</p>', '<div class="subscription-kit"><span>Venda de kits · 10 × R$ 1.049</span><strong>R$ 10.490</strong><small>Receita de venda única, adicional às assinaturas.</small></div>'],
+  ['<footer class="fin-plan-source">Fonte: Plano de Negócio</footer>', '']
+]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['<footer class="fin-plan-source">Fonte: Plano de Negócio · cálculo simplificado</footer>', ''],
+  ['<text class="return-point-label" x="963" y="92" text-anchor="end">retorno · 26,7 meses</text>', '']
+]);
+const cenarioSlide = window.SENSO_B.find(slide => slide.html.includes('Estimativas, não vendas realizadas.'));
+refineSlideCopy(cenarioSlide, [['<small>Estimativas, não vendas realizadas.</small>', '']]);
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
 refineSlideCopy(partnerSlide, [
   ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],
