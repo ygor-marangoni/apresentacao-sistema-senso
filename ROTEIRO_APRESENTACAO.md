@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“Cem assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. Dez kits Essenciais representam R$ 10.490 em receita de venda única. A instalação já está incluída no preço e custa de R$ 120 a R$ 180 por kit. Após componentes e instalação, restam R$ 340 a R$ 400 por kit antes dos demais custos. Nas assinaturas, o lucro projetado de R$ 3 mil corresponde a 20% da receita. A contribuição dos kits ainda não está incluída nesse resultado líquido.”
+“Cem assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. O Kit Essencial custa R$ 1.049 com instalação. Descontando aproximadamente R$ 529 em componentes e R$ 150 de instalação, restam R$ 370 por kit antes dos demais custos e impostos. Dez kits representariam R$ 3.700 antes desses custos. Nas assinaturas, o resumo projeta R$ 3 mil de lucro mensal; a contribuição líquida dos kits ainda não está incluída nessa conta.”
 
 ## 10 · Caminho até o lucro · 1min · Rafael
 

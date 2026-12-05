@@ -119,6 +119,17 @@ refineSlideCopy(window.SENSO_B[1], [
   ['R$ 80 mil de investimento ÷ R$ 3 mil de lucro mensal.', 'R$ 80 mil de investimento ÷ R$ 3 mil mensais das assinaturas.']
 ]);
 window.SENSO_B[0].notes += ' O preço de R$ 1.049 do Kit Essencial já inclui instalação; ela custa R$ 120 a R$ 180 por unidade. Após R$ 529 em componentes e instalação, restam de R$ 340 a R$ 400 por kit antes de outros custos. Para dez kits seriam R$ 3.400 a R$ 4.000 antes desses custos; isso não é lucro líquido e não foi somado ao lucro de R$ 3 mil das assinaturas.';
+refineSlideCopy(window.SENSO_B[0], [
+  ['Instalação incluída: custo de R$ 120 a R$ 180 por kit.', 'Por kit: R$ 1.049 − R$ 529 em componentes − R$ 150 em instalação = R$ 370.'],
+  ['Após componentes e instalação: R$ 340 a R$ 400 por kit, antes dos demais custos.', '10 kits: R$ 3.700 antes de demais despesas e impostos.'],
+  ['margem líquida projetada', 'margem líquida prevista no resumo']
+]);
+refineSlideCopy(window.SENSO_B[1], [
+  ['Retorno acumulado com o lucro projetado das assinaturas.', 'Simulação com o lucro projetado das assinaturas, sem incluir kits.'],
+  ['RETORNO SIMPLES', 'SIMULAÇÃO · RETORNO SIMPLES'],
+  ['Após a estabilização, considerando lucro constante destinado à recuperação do investimento.', 'Após a estabilização, com lucro de assinaturas constante. A contribuição líquida dos kits ainda não integra esta conta.']
+]);
+window.SENSO_B[0].notes = 'O resumo executivo projeta R$ 15 mil mensais com 100 assinaturas e margem líquida de 20%, ou R$ 3 mil. A composição dos custos dessa margem não está discriminada. O Kit Essencial custa R$ 1.049 com instalação; usando R$ 529 de componentes arredondados e R$ 150 de instalação, restam R$ 370 por kit antes de demais despesas e tributos. Para dez kits, R$ 3.700 antes desses custos não é lucro líquido nem pode ser somado diretamente aos R$ 3 mil. O DRE cita margem bruta de 88% sobre receita líquida total, mas seus números não fecham com custos e faturamento informados; não demonstra margem do SaaS.';
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));
 refineSlideCopy(partnerSlide, [
   ['Parceiros potenciais para viabilizar o produto e levar o cuidado a mais famílias.', 'Rede potencial para desenvolver o produto e chegar às famílias.'],

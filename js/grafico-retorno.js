@@ -27,8 +27,8 @@
             callbacks:{title: itens => itens[0].parsed.x === 0 ? 'Início da projeção' : `Mês ${itens[0].parsed.x} após estabilização`,
               label: item => {
                 const mes=item.parsed.x, gerado=mes*lucroMensal;
-                return [`Lucro no mês: ${dinheiro(mes ? lucroMensal : 0)}`,
-                  `Lucro acumulado: ${dinheiro(gerado)}`,
+                return [`Lucro projetado no mês: ${dinheiro(mes ? lucroMensal : 0)}`,
+                  `Lucro projetado acumulado: ${dinheiro(gerado)}`,
                   `Investimento recuperado: ${dinheiro(Math.min(investimento,gerado))}`,
                   `Falta recuperar: ${dinheiro(Math.max(0,investimento-gerado))}`,
                   `Saldo após investimento: ${dinheiro(gerado-investimento)}`];
