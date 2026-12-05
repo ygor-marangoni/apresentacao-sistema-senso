@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“No plano financeiro, 100 assinaturas representam R$ 15 mil mensais e dez kits acrescentam R$ 10.490, totalizando R$ 25.490. O plano informa custos fixos e variáveis de R$ 50.412,38, uma diferença negativa de R$ 24.922,38 antes de outros ajustes. Cada kit Essencial tem custo estimado de componentes de R$ 529, além da instalação. Precisamos verificar se esses custos já integram o total antes de calcular o resultado final e o retorno.”
+“O plano financeiro detalhado projeta R$ 25.490 por mês em assinaturas e kits, contra R$ 50.412,38 em custos fixos e variáveis: uma diferença negativa de R$ 24.922,38 antes de outros ajustes. O Kit Essencial tem custo de componentes de aproximadamente R$ 529, além da instalação; precisamos verificar se ele está incluído no total. Já o resumo executivo, para a fase enxuta, prevê margem de 20% e retorno entre 24 e 30 meses. As estruturas precisam ser conciliadas antes de confirmar esses indicadores.”
 
 ## 10 · Operação em escala · 1min · Rafael
 
