@@ -53,11 +53,11 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“Na fase enxuta, 100 assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. O lucro projetado de R$ 3 mil corresponde a 20% dessa receita; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. O retorno previsto é de 24 a 30 meses. Na operação detalhada, projetamos R$ 25.490 por mês em assinaturas e kits, contra R$ 50.412,38 em custos, uma diferença negativa de R$ 24.922,38 antes de outros ajustes. As duas projeções precisam ser conciliadas.”
+“Na fase enxuta, 100 assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. O lucro projetado de R$ 3 mil corresponde a 20% dessa receita; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. Para iniciar essa estrutura, estimamos um investimento de R$ 80 mil.”
 
-## 10 · Operação em escala · 1min · Rafael
+## 10 · Caminho até o lucro · 1min · Rafael
 
-“O segundo cenário estima R$ 545.465,96 para uma operação em escala. Estoque e caixa mínimo somam R$ 293.465,99 de capital de giro, já incluído no total. Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença entre os cenários ainda precisa ser detalhada e conciliada com o plano comercial.”
+“O gráfico mostra o retorno acumulado para a estrutura enxuta. A linha parte de R$ 80 mil investidos e sobe R$ 3 mil por mês, considerando o lucro constante após a estabilização. Nesse cálculo simples, o investimento é recuperado em aproximadamente 26,7 meses. O prazo não inclui o tempo até estabilizar a operação e depende de alcançarmos o lucro projetado.”
 
 ## 11 · Avaliação estratégica · 1min10s · Rafael
 
