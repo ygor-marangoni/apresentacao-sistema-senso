@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“No cenário inicial, 100 clientes a R$ 150 representam R$ 15 mil mensais. A margem líquida de 20% é uma hipótese: custos, despesas e impostos ainda precisam ser detalhados. Com ela, estimamos R$ 3 mil por mês e 26,7 meses de retorno simples após a estabilização. A conta não inclui o tempo até atingir 100 clientes e precisa ser complementada pelo fluxo de caixa. O ponto de equilíbrio depende dos custos fixos e da margem de contribuição por cliente.”
+“No cenário inicial, 100 clientes a R$ 150 representam R$ 15 mil mensais em assinaturas. Para alcançar a margem líquida de 20%, os custos, despesas e tributos precisam somar R$ 12 mil, restando R$ 3 mil de lucro mensal. Dividindo os R$ 80 mil por esse resultado, chegamos a 26,7 meses após a estabilização. O detalhamento dos R$ 12 mil por categoria e o fluxo de caixa ainda precisam ser construídos.”
 
 ## 10 · Operação em escala · 1min · Rafael
 
