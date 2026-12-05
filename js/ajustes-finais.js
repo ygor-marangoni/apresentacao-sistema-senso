@@ -77,6 +77,11 @@ refineSlideCopy(window.SENSO_B[0], [
 refineSlideCopy(window.SENSO_B[1], [
   ['Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença entre cenários ainda precisa ser detalhada.', 'Na fase inicial, prevemos uma estrutura enxuta, com investimento de R$ 80 mil.']
 ]);
+refineSlideCopy(window.SENSO_B[0], [
+  ['<p>Estimamos R$ 3 mil de lucro mensal e investimento inicial de R$ 80 mil.</p>', '<div class="finance-margin-detail"><div><span>Assinaturas no ano · R$ 15 mil × 12</span><b>R$ 180 mil</b></div><div><span>Receita mensal − lucro projetado</span><b>R$ 15 mil − R$ 3 mil</b></div><p>Custos, despesas e tributos implícitos: R$ 12 mil/mês. Assim, R$ 3 mil ÷ R$ 15 mil = 20%.</p></div><p>Investimento inicial previsto: R$ 80 mil.</p>'],
+  ['A margem e o retorno se referem à estrutura enxuta; a operação detalhada considera uma estrutura maior.', 'A operação detalhada ao lado considera uma estrutura maior.']
+]);
+window.SENSO_B[0].notes = 'Com 100 assinaturas de R$ 150, projetamos R$ 15 mil por mês ou R$ 180 mil em 12 meses, sem incluir kits. A margem de 20% equivale a R$ 3 mil divididos por R$ 15 mil. Para obter esse lucro, o total implícito de custos, despesas e tributos seria R$ 12 mil por mês. O plano não discrimina esse total por categoria. A projeção de retorno para a estrutura enxuta é de 24 a 30 meses, com investimento inicial de R$ 80 mil. Na operação detalhada, receita de R$ 25.490 e custos de R$ 50.412,38 resultam em diferença negativa de R$ 24.922,38 antes de outros ajustes. As duas projeções não estão conciliadas.';
 refineSlideCopy(window.SENSO_B[1], [['Uma estrutura diferente do cenário inicial, com premissas próprias.', 'Estrutura detalhada no plano para uma operação com 100 clientes.']]);
 window.SENSO_B[1].notes = 'A operação em escala estima R$ 545.465,96. Estoque inicial e caixa mínimo somam R$ 293.465,99 de capital de giro, já incluído no total. Os R$ 80 mil do cenário inicial usam outra estrutura; a diferença precisa ser detalhada e conciliada com o plano comercial.';
 const partnerSlide = window.SENSO_B.find(s => s.title.startsWith('Parcerias para'));

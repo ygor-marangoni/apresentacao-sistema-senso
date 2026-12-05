@@ -53,7 +53,7 @@ Os slides de conteúdo 1 a 15 ocupam 14min30s; o encerramento completa 15 minuto
 
 ## 09 · Cenário financeiro inicial · 1min · Rafael
 
-“Para a operação detalhada, projetamos R$ 25.490 por mês em assinaturas e kits, contra R$ 50.412,38 em custos fixos e variáveis: uma diferença negativa de R$ 24.922,38 antes de outros ajustes. O Kit Essencial tem custo de componentes de aproximadamente R$ 529, além da instalação. Para a fase inicial, com uma estrutura enxuta, estimamos margem de 20% e retorno entre 24 e 30 meses.”
+“Na fase enxuta, 100 assinaturas a R$ 150 representam R$ 15 mil por mês, ou R$ 180 mil em 12 meses. O lucro projetado de R$ 3 mil corresponde a 20% dessa receita; para isso, custos, despesas e tributos somariam R$ 12 mil mensais, embora essa composição não esteja discriminada no plano. O retorno previsto é de 24 a 30 meses. Na operação detalhada, projetamos R$ 25.490 por mês em assinaturas e kits, contra R$ 50.412,38 em custos, uma diferença negativa de R$ 24.922,38 antes de outros ajustes. As duas projeções precisam ser conciliadas.”
 
 ## 10 · Operação em escala · 1min · Rafael
 
