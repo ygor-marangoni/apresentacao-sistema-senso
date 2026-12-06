@@ -179,3 +179,7 @@ window.SENSO_A[2].notes = 'O plano define dois públicos: idosos de 70 a 85 anos
 /* O cronograma soma 15 minutos de apresentação e 5 minutos de demonstração. */
 const presentationTiming = ['0:25','0:50','0:50','0:55','1:30','1:00','0:55','0:55','1:00','1:00','1:10','0:45','1:05','1:05','1:05','5:00','0:30'];
 [...window.SENSO_A, ...window.SENSO_B].forEach((slide, i) => { slide.duration = presentationTiming[i]; });
+/* O título do card já explica que são cenários; removemos a legenda redundante. */
+[...window.SENSO_A, ...window.SENSO_B].forEach(slide => {
+  if (slide.html) slide.html = slide.html.replace('<p>Hipóteses para orientar o planejamento comercial.</p>', '');
+});

@@ -25,3 +25,28 @@
 .subscription-kit{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:baseline;margin-top:30px;padding-top:19px;border-top:1px solid #cfe1d8}.subscription-kit span{font-size:19px;color:#476b62}.subscription-kit strong{font-size:25px}.subscription-kit small{grid-column:1/-1;font-size:17px;color:#58756f}
 .finance-reconciled .finance-margin-detail>div{font-size:23px;line-height:1.25;padding:16px 0}.finance-reconciled .finance-margin-detail p{font-size:22px;line-height:1.4;margin:18px 0 0}.finance-subscriptions .subscription-kit{margin-top:20px;padding-top:14px;gap:5px 18px}.finance-subscriptions .subscription-kit small{font-size:16px;line-height:1.35}
 .finance-subscriptions .subscription-assumptions{margin-top:24px}.finance-subscriptions .subscription-results{margin-top:28px}.finance-subscriptions .kit-highlight{display:block;margin-top:22px;padding-top:16px}.kit-highlight-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.kit-highlight-head span{font-size:17px;letter-spacing:1px;font-weight:700;color:#32846e}.kit-highlight-head strong{font-size:40px;line-height:1;color:#0d755a}.kit-highlight p{font-size:20px;line-height:1.35;color:#476b62;margin:10px 0 12px}.kit-highlight-total{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.kit-highlight-total b{font-size:23px;color:#0d3851}.kit-highlight-total span{font-size:17px;line-height:1.35;color:#58756f}.return-chart-summary p{font-size:26px;font-weight:700;line-height:1.35}.return-chart-summary div{margin-top:28px;padding:20px 22px;border-radius:14px;background:#ffffff12;color:#e2f1e9;font-size:23px;line-height:1.35}.return-chart-summary div b,.return-chart-summary div span{display:block}.return-chart-summary div span{font-size:20px;color:#c0ded3;margin-top:8px}
+
+/* Tipografia reforçada para leitura em projeção nos slides mais densos. */
+.return-chart-summary .finance-label{font-size:19px;letter-spacing:1.7px}
+.return-chart-summary>strong small{font-size:30px}
+.return-chart-summary p{font-size:28px;line-height:1.4}
+.return-chart-summary div{font-size:25px;line-height:1.42;color:#eaf5f0}
+.return-chart-summary div span{font-size:22px;color:#d4e8df}
+.return-plot .return-axis-labels{fill:#3d6259}
+.pipeline section p{font-size:24px;line-height:1.42;color:#405f5a}
+.pipeline-footer{gap:56px;padding:26px 30px}
+.pipeline-footer p,.pipeline-footer small{font-size:22px;line-height:1.45;color:#355a54}
+.mvp-tech{font-size:22px;line-height:1.45;color:#45665e;font-weight:600}
+.live-refined-tag{font-size:24px;color:#d7e9e2;font-weight:600}
+.finance-subscriptions .kit-highlight-head span{font-size:19px;color:#24755f}
+.finance-subscriptions .kit-highlight p{font-size:24px;line-height:1.4;color:#355e54}
+.finance-subscriptions .kit-highlight-total{gap:10px 18px}
+.finance-subscriptions .kit-highlight-total b{font-size:26px}
+.finance-subscriptions .kit-highlight-total{align-items:flex-start;flex-direction:column;gap:4px}
+.finance-subscriptions .kit-highlight-total span{font-size:22px;line-height:1.35;color:#35584f}
+.mvp-layout{margin-top:26px}
+.mvp-tech{margin-top:20px}
+.finance-subscriptions .subscription-assumptions{margin-top:16px}
+.finance-subscriptions .subscription-results{margin-top:18px}
+.finance-subscriptions .subscription-results b{margin:7px 0}
+.finance-subscriptions .kit-highlight{margin-top:14px}

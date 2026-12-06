@@ -22,8 +22,8 @@
         }]},
         options:{responsive:true, maintainAspectRatio:false, animation:false,
           interaction:{mode:'nearest', axis:'x', intersect:false},
-          plugins:{legend:{display:false}, tooltip:{backgroundColor:'#0d3851', padding:15,
-            titleFont:{size:16}, bodyFont:{size:15}, displayColors:false,
+          plugins:{legend:{display:false}, tooltip:{backgroundColor:'#0d3851', padding:18,
+            titleFont:{size:21, weight:'700'}, bodyFont:{size:19}, displayColors:false,
             callbacks:{title: itens => itens[0].parsed.x === 0 ? 'Início da projeção' : `Mês ${itens[0].parsed.x} após estabilização`,
               label: item => {
                 const mes=item.parsed.x, gerado=mes*lucroMensal;
@@ -33,9 +33,9 @@
                   `Falta recuperar: ${dinheiro(Math.max(0,investimento-gerado))}`,
                   `Saldo após investimento: ${dinheiro(gerado-investimento)}`];
               }}}},
-          scales:{x:{type:'linear', min:0, max:30, ticks:{stepSize:6, color:'#54756b', font:{size:17}},
-              grid:{display:false}, title:{display:true,text:'Meses após a estabilização',color:'#54756b',font:{size:17}}},
-            y:{min:-80000,max:20000, ticks:{stepSize:20000,color:'#54756b',font:{size:16},
+          scales:{x:{type:'linear', min:0, max:30, ticks:{stepSize:6, color:'#3d6259', font:{size:19}},
+              grid:{display:false}, title:{display:true,text:'Meses após a estabilização',color:'#3d6259',font:{size:19}}},
+            y:{min:-80000,max:20000, ticks:{stepSize:20000,color:'#3d6259',font:{size:18},
                 callback:v=>v===0?'R$ 0':`${v<0?'− ':''}R$ ${Math.abs(v)/1000} mil`},
               grid:{color:ctx=>ctx.tick.value===0?'#0d3851':'#cadfd5',lineWidth:ctx=>ctx.tick.value===0?2:1}}}
         }
